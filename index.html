@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matchup Creator Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="stadium-bg"></div>
+
+    <div class="main-layout">
+        
+        <div class="sidebar">
+            <button id="modeClubs" class="mode-btn active">🛡️ Kulüpler</button>
+            <button id="modeNational" class="mode-btn">🌍 Milli Takımlar</button>
+        </div>
+
+        <div class="container">
+            <h1 id="mainTitle">KULÜPLER EŞLEŞTİRMESİ</h1>
+            
+            <div class="slots-container">
+                <div class="slot-column">
+                    <div class="toggle-group hc-toggle">
+                        <input type="checkbox" id="hcSlot1">
+                        <label for="hcSlot1">🔥 Hardcore</label>
+                    </div>
+                    <div class="slot" id="slot1">?</div>
+                </div>
+                
+                <div class="vs-divider"><span>VS</span></div>
+                
+                <div class="slot-column">
+                    <div class="toggle-group hc-toggle">
+                        <input type="checkbox" id="hcSlot2">
+                        <label for="hcSlot2">🔥 Hardcore</label>
+                    </div>
+                    <div class="slot" id="slot2">?</div>
+                </div>
+            </div>
+
+            <button id="spinButton" class="action-btn">EŞLEŞMEYİ BELİRLE</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
